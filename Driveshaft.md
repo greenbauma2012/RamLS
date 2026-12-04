@@ -18,6 +18,29 @@ These are **planning calculations, not verified vehicle measurements or a final 
 - Front shaft / bearing axis: approximately **4 degrees down toward the rear**.
 - Make the mount adjustable; the bracket's orientation depends on the bearing housing design. Verify the flange and bearing measurement points and the center joint offset before ordering the shaft.
 
+## As-built measurements
+
+Bracket installed. All distances are measured to the **center of the bearing**.
+
+| Item | Measured |
+| --- | --- |
+| Carrier bearing center height | 15 5/16 inches |
+| Front shaft (TR6060 flange to bearing) | 34 9/16 inches |
+| Rear shaft (bearing to pinion) | 49 13/16 inches |
+| Total length | 84 3/8 inches |
+
+Using the same simplified model and level-floor heights as below (transmission output 17 5/8 inches, pinion 12 3/4 inches, pinion 2 degrees nose-up), the estimated static angles are:
+
+| Angle | Result |
+| --- | --- |
+| Front shaft slope | 3.84 degrees down |
+| Rear shaft slope | 2.95 degrees down |
+| Transmission to front shaft | 3.16 degrees |
+| Center U-joint | 0.89 degrees |
+| Rear U-joint | 0.95 degrees |
+
+Both joints are above Spicer's 0.5-degree minimum and within 0.06 degrees of each other. The center U-joint offset behind the bearing, slip travel, and loaded angles are not yet measured; wrap is to be controlled with a ladder or traction bar. Remeasure the installed angles at ride height.
+
 All slopes below are measured **from the transmission toward the rear**: down means the rearward end of the centerline is lower. Thus, a pinion line sloping 4.4 degrees down toward the rear has its **front yoke pointing 4.4 degrees up**. Measuring the yoke in the opposite direction without converting signs will reverse the result.
 
 ## Original geometry at 14 7/8 inches
